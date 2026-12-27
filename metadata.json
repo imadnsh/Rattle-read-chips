@@ -1,0 +1,6 @@
+{
+  "name": "L735 Lab — فاحص لينكس مينت لجهاز توشيبا",
+  "description": "أداة تشخيص أعطال وطفي مفاجئ لجهاز Toshiba Satellite L735-11F: توليد برنامج لينكس مينت لقراءة سجلات المعالج والـ EC، محلل سجلات الأعطال، ودليل فحص الأفو.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
